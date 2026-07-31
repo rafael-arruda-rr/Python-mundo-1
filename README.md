@@ -1,2 +1,2 @@
-# Python-mundo-1
+# Python
 Meu primeiro jogo feito em Python!
