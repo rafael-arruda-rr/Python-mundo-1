@@ -1,25 +1,22 @@
 from time import sleep
-from random import choice
-print('='*30)
-print('\033[1;31m JOKENTHON')
-print('\033[30m='*30)
-print('\033[1;30m Bem vindo a jokenthon!')
-print('\033[1;32;43m Suas opções: [0] PEDRA [1] PAPEL [2] TESOURA')
-itens = ('pedra','papel','tesoura')
-computador = choice ((0, 1, 2))
-jogador = int(input('Qual a sua jogada? '))
-if jogador not in (0, 1, 2):
-  print('\033[31;47mInválido! \033[30mEscolha apenas 0, 1 ou 2')
+from random import randint
+print('='*10)
+print('\033[1;31mJOKENPÔ\033[0m')
+print('='*10)
+print('Opções: [1] PEDRA [2] PAPEL [3] TESOURA')
+computador = randint(1, 3)
+jogador = int(input('Escolha: '))
+print('\033[1mJO...')
+sleep(1.0)
+print('KEN...\033[0m')
+sleep(1.0)
+print('\033[1;31mPÔ!!!\033[0m')
+if jogador == computador:
+  print('\033[1mEMPATE!\033[0m')
+elif jogador == 1 and computador == 3 or jogador == 2 and computador == 1 or jogador == 3 and computador == 2:
+  print('\033[1;32mVOCÊ VENCEU!\033[0m')
+elif jogador in (1, 2, 3):
+  print('\033[1;31mVOCÊ PERDEU!\033[0m')
 else:
-  print('\033[1;31;47mJO...')
-  sleep(1.0)
-  print('KEN...')
-  sleep(1.0)
-  print('PÔ!!!')
-  sleep(1.0)
-  if jogador == computador:
-    print('\033[1;33;40mEMPATE!')
-  elif (jogador == 0 and computador == 2 or jogador == 1 and computador == 0 or jogador == 2 and computador == 1):
-    print('\033[1;32;40mVITÓRIA!')
-  else:
-    print('\033[1;31;40mVOCÊ PERDEU!')
+  print('\033[1mJogada invalida!\033[0m') 
+
